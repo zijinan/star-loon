@@ -1,0 +1,10 @@
+# 书旗小说去广告 · Quantumult X
+# 原 Loon 插件作者：可莉；QX 转换基于 ShuQiCenterReader_remove_ads.lpx v1.1.0
+hostname = ocean.shuqireader.com, huichuan.sm.cn
+
+(?i)^https://huichuan\.sm\.cn/nativead url reject-dict
+(?i)^https://ocean\.shuqireader\.com/api/route/iosReadPage/adV2 url reject-dict
+(?i)^https://ocean\.shuqireader\.com/api/route/ios/readPage$ url reject-dict
+(?i)^https://ocean\.shuqireader\.com/api/render/load/resource url reject
+(?i)^https://ocean\.shuqireader\.com/api/ad/adserver/v1/api/getAdInfo url script-response-body https://raw.githubusercontent.com/zijinan/star-loon/main/scripts/zijinan/ShuQi/ShuQi_splash.js
+(?i)^https://ocean\.shuqireader\.com/sqios/render/render/page/bookstore$ url script-response-body https://raw.githubusercontent.com/zijinan/star-loon/main/scripts/kelee.one/Resource/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js
