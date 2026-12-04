@@ -1,0 +1,24 @@
+# 酷狗概念版去广告 · Quantumult X
+# 原 Loon 插件作者：可莉；QX 转换基于 KuGouYouth_remove_ads.lpx v1.1.2
+hostname = gateway.kugou.com, tmeadcomm.y.qq.com, us.l.qq.com, *.gdt.qq.com, tangram.e.qq.com, sdkreport.e.qq.com, pgdt.gtimg.cn, im-x.jd.com, mc.tencentmusic.com
+
+(?i)^https://us\.l\.qq\.com/exapp url reject-dict
+(?i)^https://(xs|mi|v|rpt)\.gdt\.qq\.com/ url reject-dict
+(?i)^https://tangram\.e\.qq\.com/ url reject-dict
+(?i)^https://sdkreport\.e\.qq\.com/ url reject-dict
+(?i)^https://pgdt\.gtimg\.cn/ url reject-dict
+(?i)^https://im-x\.jd\.com/ url reject-dict
+(?i)^https://mc\.tencentmusic\.com/sdk/ad/strategies url reject-dict
+(?i)^https://tmeadcomm\.y\.qq\.com/maproxy/getPbCompressAd url reject-dict
+(?i)^https://tmeadcomm\.y\.qq\.com/mareportbatch/ url reject-dict
+(?i)^https://gateway\.kugou\.com/ads\.service/ url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/v1/start_img/last\? url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/v1/yueku/tab\? url jsonjq-response-body '.data.responses |= map(select(.module == "new_song_publish" or .module == "song_rank"))'
+(?i)^https://gateway\.kugou\.com/ads\.gateway/ url reject-dict
+(?i)^http://mobilelog\.kugou\.com/adtrackconfig\.json$ url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/v1/experiment/get_params\? url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/api/user/v1/init\? url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/v2/activity/task_list\? url reject-dict
+(?i)^https://gateway\.kugou\.com/youth/v1/channel/tab_list\? url reject-dict
+(?i)^https://gateway\.kugou\.com/goddess/v1/content/biz_list\? url reject-dict
+^https://tmeadcomm\.y\.qq\.com/maproxy/getAd$ url script-response-body https://raw.githubusercontent.com/zijinan/star-loon/main/scripts/zijinan/KuGouYouth/ad_speedup.js
