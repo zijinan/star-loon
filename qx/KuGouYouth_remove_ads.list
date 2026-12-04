@@ -1,0 +1,22 @@
+# 酷狗概念版去广告 · 可选域名分流
+host, us.l.qq.com, reject
+host, xs.gdt.qq.com, reject
+host, tangram.e.qq.com, reject
+host, pgdt.gtimg.cn, reject
+host, adsmind.gdtimg.com, reject
+host-suffix, gdt.qq.com, reject
+host, sdkreport.e.qq.com, reject
+host, p.l.qq.com, reject
+host, monitor.l.qq.com, reject
+host, mi.gdt.qq.com, reject
+host, v.gdt.qq.com, reject
+host, rpt.gdt.qq.com, reject
+host, ad.tencentmusic.com, reject
+host, tmead.y.qq.com, reject
+host, adservice.kugou.com, reject
+host, sf3-fe-tos.pglstatp-toutiao.com, reject
+host, tnc3-alisc1.zijieapi.com, reject
+host, mssdk.volces.com, reject
+host, im-x.jd.com, reject
+host, ccc-wt.jd.com, reject
+host-suffix, miaozhen.com, reject
